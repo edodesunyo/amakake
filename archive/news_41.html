@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>都内在住の30代男性、遠隔地の港で遺体発見　死因を捜査、警視庁と現地警察が連携</title>
+ <link rel="stylesheet" href="../css/archive-news.css" />
+</head>
+<body>
+ <header class="news-topbar">
+   <div class="news-topbar-inner">
+     <span class="news-brand">DAILY WIRE ARCHIVE</span>
+     <span class="news-genre">社会・事件</span>
+   </div>
+ </header>
+
+ <article class="news-article">
+   <div class="news-kicker">速報・アーカイブ</div>
+   <h1 class="news-headline">都内在住の30代男性、遠隔地の港で遺体発見　死因を捜査、警視庁と現地警察が連携</h1>
+
+   <div class="news-meta">
+      <span>配信：<time id="today-date"></time></span>
+      <span>社会部</span>
+      <span>掲載区分：保管スクラップ</span>
+    </div>
+
+   <section class="news-body" aria-label="記事本文">
+     <p>都内在住とみられる30代男性が、東京都から遠く離れた港で遺体となって発見されていたことが分かった。現地警察は事件と事故の両面から捜査を進めており、男性が死亡した経緯や現場まで移動した経路について詳しく調べている。</p>
+
+     <p>警察によると、遺体は港の岸壁付近に打ち上げられた状態で発見された。司法解剖の結果、男性の腹部には大量の海水が確認されたほか、両耳および口腔内からも砂や海水が検出されたという。両腕は何者かに引きちぎられ、遺体の状態から、男性が生前に何らかの異常な状況に置かれていた可能性もあるとみられる。</p>
+
+     <p>現場は男性の居住地から大きく離れており、自力で同港まで移動したのか、第三者が関与したのかは明らかになっていない。警察は、発見場所や遺体の状況に不審な点があるとして、事件性の有無を慎重に調べている。</p>
+
+     <p>警察は男性の交友関係や直近の足取りを確認するとともに、現場周辺の防犯カメラ映像などを分析し、身元の特定と死亡に至るまでの詳しい経緯の解明を進めている。</p>
+   </section>
+
+   <footer class="news-footer">
+     <a class="news-home-link" href="../index.html">ホームに戻る</a>
+     <span>40/40</span>
+   </footer>
+ </article>
+<script>
+    (function () {
+      'use strict';
+      const el = document.getElementById('today-date');
+      if (!el) return;
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = now.getMonth() + 1;
+      const d = now.getDate();
+      el.textContent = `${y}年${m}月${d}日`;
+el.setAttribute(
+  'datetime',
+  `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`
+);
+    })();
+  </script>
+</body>
+</html>
+

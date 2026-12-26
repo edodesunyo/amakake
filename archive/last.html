@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>40/40</title>
+ <link rel="stylesheet" href="../css/archive-last.css" />
+</head>
+<body>
+ <!-- パスワード入力画面 -->
+ <section id="lock-screen" class="lock-wrap" aria-label="閲覧認証">
+   <h1 class="lock-title">パスワードを入力してください</h1>
+   <p class="lock-hint">パスワードヒント：贄が召された日4桁</p>
+
+   <form id="lock-form" class="lock-form">
+     <input
+       id="pass-input"
+       class="lock-input"
+       type="text"
+       inputmode="numeric"
+       maxlength="4"
+       autocomplete="off"
+       placeholder="0000"
+       aria-label="4桁のパスワード"
+     />
+     <button type="submit" class="lock-btn">開く</button>
+   </form>
+
+   <p id="lock-error" class="lock-error" role="alert"></p>
+ </section>
+
+ <!-- 解除後に表示される最終ページ -->
+ <article id="main-sheet" class="sheet" hidden>
+   <div class="sheet-header">FINAL RECORD</div>
+
+   <section class="letter" aria-label="結びの記録">
+     <p>海翔村の真実に気づいてくださり、ありがとうございます。</p>
+     <p>僕は結局、3人を救えませんでした。彼女達は年頃の女の子らしく、恋バナが好きでした。この村を出て、素敵な恋がしたいとよく話していたのです。あの日誰一人救うことができず、逃げるように去ってしまった僕からの、せめてもの罪滅ぼしとしてこのゲームの製作を決めました。</p>
+     <p>今もまだあの忌々しい村の風習は続いていて、新たな犠牲者が出るのだろうと思います。本州に戻ってから僕は警察に行きました。持ち得る全ての資料を見せて事情を話しても、管轄外だと迷惑そうな顔をされるだけでした。誰も信じてくれなかったこの話を、こうしてヒントを散りばめることで、まだ見ぬ誰かに気づいて欲しかったのです。</p>
+     <p>このゲームは開発中止になりました。万全だったはずのスタッフが、開発が進むにつれて皆一様に耳鳴りを訴え出したのです。「さざ波が聞こえる」と。プラセボ効果でしょうか、次第に僕も聞こえるようになりました。症状は酷くなるばかり。まともに働けるスタッフがいなくなり、開発は頓挫しました。それでも僕は、これを世に出す使命があったから。なんとかここまで完成させることができました。</p>
+     <p>もう、違和感に耐えられないんです。海なんてないはずの都会の真ん中で、ずっとさざ波の音がするのが。だから、今は船に乗っています。あの島に行こうと思うんです。3人に完成を伝えるためにも、必ず。</p>
+   </section>
+
+   <footer class="sheet-footer">
+     <a class="home-link" href="./news_40.html">ホームに戻る</a>
+     <span class="page-no">39/40</span>
+   </footer>
+ </article>
+
+ <script>
+   (function () {
+     'use strict';
+
+     const CORRECT_PASS = '0714';
+     const form = document.getElementById('lock-form');
+     const input = document.getElementById('pass-input');
+     const errorEl = document.getElementById('lock-error');
+     const lockScreen = document.getElementById('lock-screen');
+     const mainSheet = document.getElementById('main-sheet');
+
+     function normalizeDigits(str) {
+       return str
+         .trim()
+         .replace(/[０-９]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0xfee0));
+     }
+
+     form.addEventListener('submit', function (event) {
+       event.preventDefault();
+       const value = normalizeDigits(input.value);
+
+       if (value === CORRECT_PASS) {
+         lockScreen.hidden = true;
+         mainSheet.hidden = false;
+         window.scrollTo({ top: 0, behavior: 'auto' });
+       } else {
+         errorEl.textContent = 'パスワードが違います。';
+         input.select();
+       }
+     });
+   })();
+ </script>
+</body>
+</html>

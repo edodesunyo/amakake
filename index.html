@@ -1,0 +1,301 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>あまかけっ！ 〜きみと見た水平線〜 公式サイト</title>
+  <link rel="stylesheet" href="./css/base.css" />
+</head>
+
+<!-- 画像拡大モーダル -->
+  <div id="lightbox" class="lightbox" hidden aria-modal="true" role="dialog">
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <figure class="lightbox-panel">
+      <button type="button" class="lightbox-close" data-lightbox-close aria-label="閉じる">×</button>
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+<body>
+  <!-- 共通ヘッダー -->
+   
+  <!-- 0/40 入口パスワードゲート -->
+  <div id="entry-gate" class="entry-gate" role="dialog" aria-modal="true" aria-labelledby="entry-gate-title">
+    <div class="entry-gate-card">
+      <div class="entry-gate-no">0/40</div>
+      <h1 id="entry-gate-title" class="entry-gate-title">入場認証</h1>
+
+      <p class="entry-gate-notice">
+        ※このサイトに辿り着いた方へ<br />
+        素人が趣味で作ったかがみの超絶リスペクトなんちゃってARG風サイトです。全てフィクションで実在しません。パスワードをご存知の方のみどうぞ。
+      </p>
+
+      <form id="entry-gate-form" class="entry-gate-form">
+        <input
+          id="entry-gate-input"
+          class="entry-gate-input"
+          type="password"
+          autocomplete="off"
+          placeholder="パスワードを入力"
+          aria-label="サイト入場パスワード"
+        />
+        <button type="submit" class="entry-gate-btn">入る</button>
+      </form>
+
+      <p id="entry-gate-error" class="entry-gate-error" role="alert"></p>
+    </div>
+  </div>
+  <header>
+    <div class="header-inner">
+      <button type="button" class="logo" data-nav="home" data-no="1/40">
+        あまかけっ！ <span>〜きみと見た水平線〜</span>
+      </button>
+      <nav aria-label="メインナビゲーション">
+        <button type="button" class="nav-btn is-active" data-nav="home" data-no="1/40" aria-current="page">HOME</button>
+        <button type="button" class="nav-btn" data-nav="story" data-no="2/40">STORY</button>
+        <button type="button" class="nav-btn" data-nav="characters" data-no="3/40">CHARACTERS</button>
+        <button type="button" class="nav-btn" data-nav="gallery" data-no="7/40">GALLERY</button>
+        <button type="button" class="nav-btn" data-nav="world" data-no="8/40">WORLD</button>
+        <button type="button" class="nav-btn" data-nav="special" data-no="9/40">SPECIAL</button>
+        <button type="button" class="nav-btn" data-nav="product" data-no="10/40">PRODUCT</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1/40 HOME -->
+    <section id="view-home" class="page-view is-active">
+      <div class="hero-banner">
+        <div class="catch">離島で始まる、ひと夏の恋と記憶</div>
+        <h1>あまかけっ！ 〜きみと見た水平線〜</h1>
+        <p>「ねえ、今年の夏のこと、ずっと覚えていてくれる？」</p>
+      </div>
+      <div class="card">
+        <h2 class="section-title">NEWS / お知らせ</h2>
+        <p>・公式サイトを公開しました！</p>
+        <p>・海翔村の皆様、取材へのご協力ありがとうございました！</p>
+        <p>・<strong>SPECIAL</strong>ページのサイト内検索から、作中の気になる用語を調べてみてくださいね。</p>
+        <p>・<strong>GALLERY</strong>は現在準備中です。もうしばらくお待ちください。</p>
+      </div>
+    </section>
+
+    <!-- 2/40 STORY -->
+    <section id="view-story" class="page-view">
+      <div class="card">
+        <h2 class="section-title">STORY</h2>
+        <p>夏休み。大学の掲示板で見つけた一枚の張り紙——<br>
+        <strong>「天翔祭（あまかけまつり）ボランティア募集！」</strong></p>
+        <p>何となく惹かれるまま、大学生の<strong>主人公（なまえ変更可能）</strong>は小さな離島・<strong>天翔村（あまかけむら）</strong>へと単身でやってきた。</p>
+        <p>澄んだ青い海、のどかな風、そして島で出会った3人の少女たち。<br>
+        恵、紗智子、舞——彼女たちと過ごす、忘れられないひと夏の物語が今、始まる！</p>
+      </div>
+    </section>
+
+    <!-- 3/40 CHARACTERS一覧 -->
+    <section id="view-characters" class="page-view">
+      <div class="card">
+        <h2 class="section-title">CHARACTERS</h2>
+        <div class="char-grid">
+          <button type="button" class="char-card" data-nav="char-megumi" data-no="4/40">
+            <div class="stand-placeholder">🌸<small>立ち絵準備中</small></div>
+            <h3>小林 恵</h3>
+            <p style="font-size:0.85rem;color:#6b7f93;">こばやし めぐ</p>
+          </button>
+          <button type="button" class="char-card" data-nav="char-sachiko" data-no="5/40">
+            <div class="stand-placeholder">🌻<small>立ち絵準備中</small></div>
+            <h3>高橋 紗智子</h3>
+            <p style="font-size:0.85rem;color:#6b7f93;">たかはし さちこ</p>
+          </button>
+          <button type="button" class="char-card" data-nav="char-mai" data-no="6/40">
+            <div class="stand-placeholder">🌊<small>立ち絵準備中</small></div>
+            <h3>天之瀬 舞</h3>
+            <p style="font-size:0.85rem;color:#6b7f93;">あまのせ まい</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4/40 小林恵 -->
+    <section id="view-char-megumi" class="page-view">
+      <div class="card">
+        <h2 class="section-title">小林 恵（こばやし めぐ）</h2>
+        <div class="char-detail-layout">
+          <div class="stand-placeholder" style="height:280px;font-size:4rem;">🌸<small>立ち絵差し替え予定枠</small></div>
+          <div>
+            <p class="quote">「わたしのこと、ずっと覚えていてくれる？」</p>
+            <p class="quote">「あおむし・けむし・てんとうむし♪それからおまけに冷凍コオロギ♪」</p>
+            <p>15歳の少女。あまり学校には顔を出さないレアキャラ。<br>
+            おっとりとした性格で、誰にでも優しい。少し男性恐怖症気味だが、主人公にだけ心を許している。紗智子とは幼馴染で、本物の姉妹のよう。<br>
+            何かと主人公のことを気にかけてくれる姉御肌な一面もあり、今後も頼ることになるだろう。</p>
+            <table class="spec-table">
+              <tr><th>身長 / 体重</th><td>154cm / 33kg</td></tr>
+              <tr><th>好きなもの</th><td>おいしいもの、紗智子と舞</td></tr>
+            </table>
+            <button type="button" class="btn-back" data-nav="characters" data-no="3/40">← 一覧に戻る</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5/40 高橋紗智子 -->
+    <section id="view-char-sachiko" class="page-view">
+      <div class="card">
+        <h2 class="section-title">高橋 紗智子（たかはし さちこ）</h2>
+        <div class="char-detail-layout">
+          <div class="stand-placeholder" style="height:280px;font-size:4rem;">🌻<small>立ち絵差し替え予定枠</small></div>
+          <div>
+            <p class="quote">「ねえねえ、サチが知らないこと、いっぱい教えて？」</p>
+            <p class="quote">「ねえ、帰るときはサチもつれてって？　おねが～い！」</p>
+            <p>14歳の少女。元気いっぱいで、年上には見えない振る舞いが多い。<br>
+            明るく元気で、少し天然な性格。おバカキャラで、村のみんなに愛されている。恵とは幼馴染で家も近く、頻繁にお泊まりをしているらしい。<br>
+            最近のマイブームは主人公から外の話を聞くこと。海翔村からは一歩も外に出たことがないらしく、何を話しても驚かれる。</p>
+            <table class="spec-table">
+              <tr><th>身長 / 体重</th><td>159cm / 44kg</td></tr>
+              <tr><th>好きなもの</th><td>村のみんな、走ること！</td></tr>
+            </table>
+            <button type="button" class="btn-back" data-nav="characters" data-no="3/40">← 一覧に戻る</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6/40 天之瀬舞 -->
+    <section id="view-char-mai" class="page-view">
+      <div class="card">
+        <h2 class="section-title">天之瀬 舞（あまのせ まい）</h2>
+        <div class="char-detail-layout">
+          <div class="stand-placeholder" style="height:280px;font-size:4rem;">🌊<small>立ち絵差し替え予定枠</small></div>
+          <div>
+            <p class="quote">「これが、私の使命ですから。失敗は許されません」</p>
+            <p class="quote">「この島から出て行って。二度と顔も見たくありません」</p>
+            <p>13歳の少女。天翔村に代々伝わる巫女の家に生まれた。<br>
+            規律正しく、礼儀を重んじる性格。恵と紗智子が幼く見えるせいか、歳の割にどこか冷めた印象がある。だが、恵や紗智子の前ではとても優しい顔をしていることがあり、根は優しい少女なのだろう。</p>
+            <table class="spec-table">
+              <tr><th>身長 / 体重</th><td>151cm / 40kg</td></tr>
+              <tr><th>好きなもの</th><td>秘密</td></tr>
+            </table>
+            <button type="button" class="btn-back" data-nav="characters" data-no="3/40">← 一覧に戻る</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7/40 GALLERY -->
+    <section id="view-gallery" class="page-view">
+      <div class="card" style="text-align:center; padding:60px 20px;">
+        <h2 class="section-title">GALLERY</h2>
+        <p style="font-size:1.4rem; font-weight:800; color:var(--primary-dark);">COMING SOON...</p>
+        <p style="color:var(--muted);">現在、イベントCG・イラストは準備中です。</p>
+      </div>
+    </section>
+
+    <!-- 8/40 WORLD -->
+    <section id="view-world" class="page-view">
+      <div class="card">
+        <h2 class="section-title">WORLD（世界観・専門用語）</h2>
+
+        <div class="world-item">
+          <button type="button" class="world-thumb-btn" data-lightbox="./images/world_school.jpg" data-caption="天翔中学校（外観）">
+            <img src="./images/world_school.jpg" alt="天翔中学校の外観" class="world-thumb" />
+            <span class="world-thumb-hint">タップで拡大</span>
+          </button>
+          <h3>天翔中学校（あまかけちゅうがっこう）</h3>
+          <p>離島・天翔村にある唯一の中学校です。人口減少が進んでおり、現在は全校生徒がわずか4名となっています。そのため学年ごとにクラスを分けることができず、すべての学年が一つの教室に集まって授業を受けています。</p>
+        </div>
+
+        <div class="world-item">
+          <button
+            type="button"
+            class="world-thumb-btn"
+            data-lightbox="./images/classroom_chalkboard_real.png" data-caption="教室"
+          >
+            <img
+              src="./images/classroom_thumb.jpg"
+              alt="教室のサムネイル"
+              class="world-thumb"
+            />
+            <span class="world-thumb-hint">タップで拡大</span>
+          </button>
+          <h3>教室</h3>
+          <p>全校生徒4名が共に机を並べる、海翔中学校でただ一つの教室です。窓からは潮風が入り、穏やかな時間が流れています。黒板にはいつも誰かの落書きが残されています。</p>
+        </div>
+
+        <div class="world-item">
+          <button type="button" class="world-thumb-btn" data-lightbox="./images/world_amanose.jpg" data-caption="天之瀬家">
+            <img src="./images/world_amanose.jpg" alt="天之瀬家の外観" class="world-thumb" />
+            <span class="world-thumb-hint">タップで拡大</span>
+          </button>
+          <h3>天之瀬家（あまのせけ）</h3>
+          <p>天翔村に代々伝わる巫女の家系。天翔祭の取り仕切りを担っており、島内でも特別な立場にあるとされております。</p>
+        </div>
+
+        <div class="world-item">
+          <button type="button" class="world-thumb-btn" data-lightbox="./images/world_takahashi.jpg" data-caption="高橋家">
+            <img src="./images/world_takahashi.jpg" alt="高橋家の外観" class="world-thumb" />
+            <span class="world-thumb-hint">タップで拡大</span>
+          </button>
+          <h3>高橋家（たかはしけ）</h3>
+          <p>高橋紗智子の実家。昔から島に暮らす一家で、小林家とは目と鼻の先にあるため、家族ぐるみの付き合いが続いています。</p>
+        </div>
+
+        <div class="world-item">
+          <button type="button" class="world-thumb-btn" data-lightbox="./images/world_kobayashi.jpg" data-caption="小林家">
+            <img src="./images/world_kobayashi.jpg" alt="小林家の外観" class="world-thumb" />
+            <span class="world-thumb-hint">タップで拡大</span>
+          </button>
+          <h3>小林家（こばやしけ）</h3>
+          <p>小林恵の実家。島の静かな区域にあり、体の弱い恵が無理なく過ごせるよう、周囲も気を配っているようです。</p>
+        </div>
+      </div>
+      <div class="world-item">
+          <button type="button" class="world-thumb-btn" data-lightbox="./images/world_syakuya.jpg"data-caption="借家">
+            <img src="./images/world_syakuya.jpg" alt="借家の外観" class="world-thumb" />
+            <span class="world-thumb-hint">タップで拡大</span>
+          </button>
+          <h3>借家（しゅじんこうのいえ）</h3>
+          <p>ボランティア期間中、過ごすこととなった主人公の家。ちょっとボロいけど、雰囲気があってこれはこれで満足しています。</p>
+        </div>
+    </section>
+
+
+    <!-- 9/40 SPECIAL -->
+    <section id="view-special" class="page-view">
+      <div class="card">
+        <h2 class="section-title">SPECIAL（サイト内検索）</h2>
+        <p>わからない用語はここで検索しよう！（最大2語まで入力できます）</p>
+        <form class="search-box" id="search-form">
+          <input type="text" id="search-input" placeholder="例：天翔村　など" />
+          <button type="submit">検索</button>
+        </form>
+        <div class="search-hint">※スペースで区切って2語まで検索できます。</div>
+        <div id="search-result"></div>
+      </div>
+    </section>
+
+    <!-- 10/40 PRODUCT -->
+    <section id="view-product" class="page-view">
+      <div class="card">
+        <h2 class="section-title">PRODUCT</h2>
+        <table class="spec-table">
+          <tr><th>タイトル</th><td>あまかけっ！ 〜きみと見た水平線〜</td></tr>
+          <tr><th>ジャンル</th><td>離島ひと夏恋愛アドベンチャー</td></tr>
+          <tr><th>発売日</th><td>未定</td></tr>
+          <tr><th>対応機種</th><td>PC（ブラウザ）</td></tr>
+          <tr><th>プロデューサー</th><td>矢谷仁志</td></tr>
+          <tr><th>スペシャルサンクス</th><td>海翔村の皆様</td></tr>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© あまかけっ！製作委員会</span>
+    <span id="page-number">1/40</span>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
+

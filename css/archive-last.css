@@ -1,0 +1,153 @@
+
+* {
+ box-sizing: border-box;
+}
+
+html,
+body {
+ margin: 0;
+ padding: 0;
+}
+
+body {
+ min-height: 100vh;
+ background: #14071a;
+ color: #e6e9ec;
+ font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", sans-serif;
+ line-height: 1.95;
+ padding: 28px 14px 48px;
+}
+
+/* パスワード解除画面 */
+.lock-wrap {
+ max-width: 460px;
+ margin: 10vh auto 0;
+ background: #1c2025;
+ border: 1px solid #343b44;
+ padding: 32px 26px;
+}
+
+.lock-title {
+ margin: 0 0 10px;
+ font-size: 1.25rem;
+ letter-spacing: 0.08em;
+}
+
+.lock-hint {
+ margin: 0 0 20px;
+ font-size: 0.92rem;
+ color: #aeb7c0;
+}
+
+.lock-form {
+ display: flex;
+ gap: 10px;
+}
+
+.lock-input {
+ flex: 1;
+ min-width: 0;
+ padding: 11px 14px;
+ background: #111407;
+ color: #f3f5f7;
+ border: 1px solid #525c68;
+ font-size: 1.05rem;
+ letter-spacing: 0.25em;
+}
+
+.lock-input:focus {
+ outline: none;
+ border-color: #c8d2dc;
+}
+
+.lock-btn {
+ padding: 11px 18px;
+ background: #e6e9ec;
+ color: #14071a;
+ border: none;
+ font-weight: 700;
+ cursor: pointer;
+}
+
+.lock-btn:hover {
+ background: #ffffff;
+}
+
+.lock-error {
+ min-height: 1.4em;
+ margin: 12px 0 0;
+ font-size: 0.88rem;
+ color: #e07a7a;
+}
+
+/* 解除後の本文シート */
+.sheet {
+ max-width: 740px;
+ margin: 0 auto;
+ background: #1b1f24;
+ border: 1px solid #343b44;
+ padding: 36px 32px 30px;
+}
+
+.sheet[hidden],
+.lock-wrap[hidden] {
+ display: none;
+}
+
+.sheet-header {
+ margin: 0 0 26px;
+ padding-bottom: 12px;
+ border-bottom: 1px solid #343b44;
+ font-size: 0.88rem;
+ color: #9aa5b1;
+ letter-spacing: 0.08em;
+}
+
+.letter p {
+ margin: 0 0 18px;
+ font-size: 1rem;
+ text-indent: 1em;
+}
+
+.sheet-footer {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ gap: 16px;
+ margin-top: 32px;
+ padding-top: 18px;
+ border-top: 1px solid #343b44;
+ font-size: 0.92rem;
+}
+
+.home-link {
+ color: #e6e9ec;
+ text-decoration: none;
+ border-bottom: 1px solid #8c98a4;
+ padding-bottom: 2px;
+}
+
+.home-link:hover {
+ color: #ffffff;
+ border-bottom-color: #ffffff;
+}
+
+.page-no {
+ color: #9aa5b1;
+ letter-spacing: 0.08em;
+}
+
+@media (max-width: 560px) {
+ .lock-wrap {
+   margin-top: 6vh;
+   padding: 24px 18px;
+ }
+
+ .lock-form {
+   flex-direction: column;
+ }
+
+ .sheet {
+   padding: 26px 20px 24px;
+ }
+ }
